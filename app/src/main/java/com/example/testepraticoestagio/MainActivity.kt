@@ -60,7 +60,7 @@ fun TelaPrincipal() {
 
                 erro = "" // limpa erro anterior
 
-                // VALIDAÇÃO SIMPLES (INICIANTE)
+
                 if (!texto.startsWith("https://") || !texto.contains(".")) {
                     erro = "Digite uma URL válida"
                     return@Button

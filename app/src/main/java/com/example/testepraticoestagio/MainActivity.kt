@@ -1,5 +1,5 @@
 package com.example.urlshortener
-
+// Bibliotecas
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -58,7 +58,7 @@ fun TelaPrincipal() {
             onClick = {
                 if (texto.isEmpty()) return@Button
 
-                erro = "" // limpa erro anterior
+                erro = "" // limpar erro anterior
 
 
                 if (!texto.startsWith("https://") || !texto.contains(".")) {
@@ -79,6 +79,7 @@ fun TelaPrincipal() {
 
                         texto = ""
                     } catch (e: Exception) {
+                        // Tratamento de erro
                         erro = "Erro ao encurtar a URL"
                     }
                     carregando = false
